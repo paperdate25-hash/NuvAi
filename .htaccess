@@ -1,0 +1,6 @@
+<IfModule mod_rewrite.c>
+    RewriteEngine On
+    
+    # Map 'api/chat' requests to 'api/chat.php'
+    RewriteRule ^api/chat$ api/chat.php [L,QSA]
+</IfModule>
